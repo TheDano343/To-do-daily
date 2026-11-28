@@ -108,7 +108,7 @@ new class extends Component
         </div>
 
         <div class="text-end">
-            <button class="btn btn-success mt-3" wire:click="$refresh"><svg xmlns="http://www.w3.org/2000/svg"
+            <button class="btn btn btn-warning mt-3" wire:click="$refresh"><svg xmlns="http://www.w3.org/2000/svg"
                     width="16" height="16" fill="currentColor" class="bi bi-bootstrap-reboot" viewBox="0 0 16 16">
                     <path
                         d="M1.161 8a6.84 6.84 0 1 0 6.842-6.84.58.58 0 1 1 0-1.16 8 8 0 1 1-6.556 3.412l-.663-.577a.58.58 0 0 1 .227-.997l2.52-.69a.58.58 0 0 1 .728.633l-.332 2.592a.58.58 0 0 1-.956.364l-.643-.56A6.8 6.8 0 0 0 1.16 8z" />

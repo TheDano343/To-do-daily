@@ -2,16 +2,14 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::redirect('/', '/dashboard');
 
 Auth::routes();
 
 Route::middleware(['auth'])->group(function()
 {
     Route::livewire('/gestion','pages::gestion.gestion');
-    Route::livewire('/dashboard','pages::dashboard.dashboard');
+    Route::livewire('/dashboard','pages::dashboard.dashboard')->name('dashboard');;
     Route::livewire('/restauracion','pages::restauracion.restauracion');
 });
 

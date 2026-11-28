@@ -10,7 +10,7 @@ class Categoria extends Model
     /** @use HasFactory<\Database\Factories\CategoriaFactory> */
     use HasFactory;
 
-    protected $primaryKey = 'idCaterogia';
+    protected $primaryKey = 'idCategoria';
 
     protected $fillable = [
         'nombre_categoria',

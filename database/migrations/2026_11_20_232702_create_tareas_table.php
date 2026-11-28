@@ -19,7 +19,7 @@ return new class extends Migration
             $table->foreign('users_id')->references('id')->on('users')->onDelete('cascade');
 
             $table->unsignedBigInteger('categorias_id')->unsigned();
-            $table->foreign('categorias_id')->references('idCaterogia')->on('categorias')->onDelete('cascade');
+            $table->foreign('categorias_id')->references('idCategoria')->on('categorias')->onDelete('cascade');
 
             $table->unsignedBigInteger('estados_id')->unsigned();
             $table->foreign('estados_id')->references('idEstado')->on('estados')->onDelete('cascade');

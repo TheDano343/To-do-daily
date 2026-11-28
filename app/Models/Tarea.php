@@ -21,7 +21,7 @@ class Tarea extends Model
 
     public function Categoria()
     {
-        return $this->belongsTo(Categoria::class, 'categorias_id','idCaterogia');
+        return $this->belongsTo(Categoria::class, 'categorias_id','idCategoria');
     }
 
     public function Estado()

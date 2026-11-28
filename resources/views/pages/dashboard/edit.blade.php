@@ -3,7 +3,7 @@
     <div class="form-group">
             <label for="">Estado</label>
                 <select  wire:model='estados_id' class="form-control">
-                    <option value="">Selecciona una categoria</option>
+                    <option value="">Selecciona una estado</option>
                     @foreach($estados as $estado)
                     <option value="{{$estado->idEstado}}">{{$estado->nombre_estado}}</option>
                     @endforeach

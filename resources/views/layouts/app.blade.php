@@ -36,7 +36,7 @@
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" id="navbarDarkDropdownMenuLink" role="button"
                                 data-bs-toggle="dropdown" aria-expanded="false">
-                                Componentes
+                                Tareas
                             </a>
 
                             <ul class="dropdown-menu dropdown-menu-white" aria-labellby="navbarDarkDropdownMenuLink">
